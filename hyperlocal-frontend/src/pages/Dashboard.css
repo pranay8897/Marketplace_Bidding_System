@@ -1,0 +1,27 @@
+.dashboard-page {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+.card {
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+.stats-card {
+  border-left: 4px solid !important;
+}
+
+.bg-primary { border-left-color: #0d6efd !important; }
+.bg-success { border-left-color: #198754 !important; }
+.bg-warning { border-left-color: #ffc107 !important; }
+.bg-danger { border-left-color: #dc3545 !important; }
+
+.quick-actions .btn {
+  text-align: left;
+  padding: 12px 16px;
+}
